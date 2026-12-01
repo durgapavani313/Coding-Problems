@@ -4,16 +4,39 @@
 
 ## Problem
 
-_Description not available._
+### Choose the Correct Output
+
+What will be the output of the following code?
+
+```
+#include <stdio.h>
+
+int main() {
+    char id[] = "EE1042B";
+    char code[3];
+    int start = 0;
+    int length = 2;
+
+    for (int i = 0; i < length; i++) {
+        code[i] = id[start + i];
+    }
+    code[length] = '\0';
+
+    printf("Code: %s\n", code);
+
+    return 0;
+}
+
+```
 
 ## Solution
 
-**Language:** c_cpp  
+**Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-01T16:04:53.781Z  
+**Submitted:** 2026-12-01T16:05:57.102Z  
 
-```c_cpp
+```cpp
 #include <stdio.h>
 
 int main() {
