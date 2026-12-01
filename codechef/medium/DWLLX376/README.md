@@ -21,7 +21,7 @@ Character found!
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-01T16:17:06.910Z  
+**Submitted:** 2026-12-01T16:17:11.048Z  
 
 ```c_cpp
 #include <stdio.h>
