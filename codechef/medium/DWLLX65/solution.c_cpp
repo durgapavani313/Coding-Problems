@@ -8,8 +8,8 @@ int main() {
     
     char convertedID = (char)zooID;
     char convertedSection = (char)zooSection;
-    printf("Zoo ID (converted to char): %c", convertedID);
-    printf("Zoo Section (converted to char): %c", convertedSection);
+    printf("Zoo ID (converted to char): %c\n", convertedID);
+    printf("Zoo Section (converted to char): %c\n", convertedSection);
     printf("Ticket Price: %f", ticketPrice);
     return 0;
 }
