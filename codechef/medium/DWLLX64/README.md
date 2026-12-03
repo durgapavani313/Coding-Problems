@@ -27,7 +27,7 @@ Converted Total Price (int): 9999
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-03T14:10:18.941Z  
+**Submitted:** 2026-12-03T14:10:39.424Z  
 
 ```c_cpp
 #include <stdio.h>
