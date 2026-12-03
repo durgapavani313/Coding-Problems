@@ -30,7 +30,7 @@ Ticket Price: 25.750000
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-03T14:45:54.123Z  
+**Submitted:** 2026-12-03T14:46:27.168Z  
 
 ```c_cpp
 #include <stdio.h>
@@ -43,8 +43,8 @@ int main() {
     
     char convertedID = (char)zooID;
     char convertedSection = (char)zooSection;
-    printf("Zoo ID (converted to char): %c", convertedID);
-    printf("Zoo Section (converted to char): %c", convertedSection);
+    printf("Zoo ID (converted to char): %c\n", convertedID);
+    printf("Zoo Section (converted to char): %c\n", convertedSection);
     printf("Ticket Price: %f", ticketPrice);
     return 0;
 }
