@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+int main() {
+    // write your code here
+    int zooID = 49;
+    int zooSection = 100;
+    float ticketPrice = 25.75f;
+    
+    char convertedID = (char)zooID;
+    char convertedSection = (char)zooSection;
+    printf("Zoo ID (converted to char): %c", convertedID);
+    printf("Zoo Section (converted to char): %c", convertedSection);
+    printf("Ticket Price: %f", ticketPrice);
+    return 0;
+}
