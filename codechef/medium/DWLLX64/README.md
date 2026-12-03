@@ -27,7 +27,7 @@ Converted Total Price (int): 9999
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-03T14:00:26.812Z  
+**Submitted:** 2026-12-03T14:10:18.941Z  
 
 ```c_cpp
 #include <stdio.h>
@@ -37,13 +37,13 @@ int main() {
     double price = 9999.9999;
 
     // Declare an int variable to store the total price of the box
-    double totalPrice;
+    int totalPrice;
 
     // Perform explicit type conversion to int for rounding off
     totalPrice = (int)price;
 
     // Print the total price in int
-    printf("Converted Total Price(int):%lf", totalPrice);
+    printf("Converted Total Price(int):%d", totalPrice);
 
     return 0;
 }
