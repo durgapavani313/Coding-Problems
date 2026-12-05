@@ -30,7 +30,7 @@ int main() {
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T14:28:35.257Z  
+**Submitted:** 2026-12-05T14:30:28.874Z  
 
 ```cpp
 #include <stdio.h>
