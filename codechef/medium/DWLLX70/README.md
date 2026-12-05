@@ -21,7 +21,7 @@ Present students after update: 480
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T14:20:42.576Z  
+**Submitted:** 2026-12-05T14:22:04.802Z  
 
 ```c_cpp
 #include <stdio.h>
