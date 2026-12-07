@@ -1,0 +1,11 @@
+#include <stdio.h>
+
+// Declare the global variable for book count here
+int books=850;
+int main() {
+    // Write your code here
+    printf("Books available before update:%d",books);
+    books=870;
+    printf("Books available after update:%d",books);
+    return 0;
+}
