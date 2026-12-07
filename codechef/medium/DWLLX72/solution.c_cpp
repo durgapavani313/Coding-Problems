@@ -4,7 +4,7 @@
 int books=850;
 int main() {
     // Write your code here
-    printf("Books available before update:%d",books);
+    printf("Books available before update:%d\n",books);
     books=870;
     printf("Books available after update:%d",books);
     return 0;
