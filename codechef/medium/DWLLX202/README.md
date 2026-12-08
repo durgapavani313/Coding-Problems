@@ -26,7 +26,7 @@ Length of the string is: 18
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-08T16:16:10.843Z  
+**Submitted:** 2026-12-08T16:16:24.681Z  
 
 ```c_cpp
 #include <stdio.h>    // Include standard input/output library
