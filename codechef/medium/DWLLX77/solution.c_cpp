@@ -1,0 +1,17 @@
+#include <stdio.h> 
+
+int main() {
+    // Declare float variables to store marks in three subjects
+    float m1 = 85.5, m2 = 90.0, m3 = 88.3;
+    float Total_Marks;
+    // Write your code
+    
+    // Calculate the total marks by adding all three subject scores
+    Total_Marks = m1 + m2 + m3;
+    
+    
+    
+    printf("Total Marks = %.1f\n", Total_Marks);
+    
+    return 0; 
+}
