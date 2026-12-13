@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+int main() {
+	// your code goes here
+    int Math, Science, English;
+    scanf("%d %d %d",&Math, &Science, &English);
+    float Total = Math + Science + English;
+    float Average_Score = Total / 3;
+    printf("Total Score: %.1f\n", Total);
+    printf("Average Score: %.1f", Average_Score);
+    return 0;
+}
+
