@@ -53,7 +53,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T09:27:42.824Z  
+**Submitted:** 2026-12-13T09:31:53.836Z  
 
 ```c_cpp
 #include <stdio.h>
@@ -84,8 +84,9 @@ int main()
         }
         else 
         {
-            printf("Division by zero is not allowed.");
+            printf("Error: Division by zero is not allowed.");
         }
+        break;
         
         case '%':
         printf("%d", a % b);
