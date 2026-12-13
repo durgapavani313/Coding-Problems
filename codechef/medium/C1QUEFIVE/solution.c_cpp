@@ -26,8 +26,9 @@ int main()
         }
         else 
         {
-            printf("Division by zero is not allowed.");
+            printf("Error: Division by zero is not allowed.");
         }
+        break;
         
         case '%':
         printf("%d", a % b);
