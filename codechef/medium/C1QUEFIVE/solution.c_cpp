@@ -1,0 +1,37 @@
+#include <stdio.h>
+
+int main() 
+{
+    int a, b;
+    char op;
+    scanf("%d %d %c", &a, &b, &op);
+    switch(op) 
+    {
+        case '+':
+        printf("%d", a + b);
+        break;
+        
+        case '-':
+        printf("%d", a - b);
+        break;
+        
+        case '*':
+        printf("%d", a * b);
+        break;
+        
+        case '/':
+        if(b != 0)
+        {
+            printf("%.2f",(float)a/b);
+        }
+        else 
+        {
+            printf("Division by zero is not allowed.");
+        }
+        
+        case '%':
+        printf("%d", a % b);
+        break;
+    }
+}
+
