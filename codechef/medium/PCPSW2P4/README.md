@@ -54,7 +54,7 @@ Distance = 240
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-12T16:30:18.606Z  
+**Submitted:** 2026-12-12T16:30:35.594Z  
 
 ```c_cpp
 #include <stdio.h>
