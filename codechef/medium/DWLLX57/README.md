@@ -8,8 +8,8 @@
 
 You are required to declare multiple variables of different data types in C. The task is to declare the variables of these following types:
 
-- An int to store the age and height (in cm) of a person.
-- A long to store the person's contact number and PIN code of his city.
+- An `int` to store the age and height (in cm) of a person.
+- A `long` to store the person's contact number and PIN code of his city.
 
 Once declared, you need to assign values to these variables and display them.
 
@@ -25,12 +25,12 @@ PIN Code: 111111
 
 ## Solution
 
-**Language:** c_cpp  
-**Runtime:** N/A  
+**Language:** C  
+**Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2026-11-29T06:21:10.617Z  
+**Submitted:** 2026-12-23T16:18:39.561Z  
 
-```c_cpp
+```c
 #include <stdio.h>
 
 int main() {
