@@ -20,12 +20,12 @@ Question 4 has 'a' as an answer
 
 ## Solution
 
-**Language:** c_cpp  
-**Runtime:** N/A  
+**Language:** C  
+**Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2026-11-21T14:05:31.472Z  
+**Submitted:** 2026-12-23T16:18:19.558Z  
 
-```c_cpp
+```c
 #include <stdio.h> // Including the standard I/O library to use printf for output
 
 int main() {
