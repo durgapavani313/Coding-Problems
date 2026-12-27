@@ -27,7 +27,7 @@ Each Person Pays: INR 220.00
 **Language:** C  
 **Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-22T16:20:21.412Z  
+**Submitted:** 2026-12-27T15:58:24.317Z  
 
 ```c
 #include <stdio.h>
