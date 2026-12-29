@@ -5,18 +5,26 @@
 ## Problem
 
 ### Display Welcome Message
-- In this example, we’re introducing a basic C program that displays a simple welcome message on the screen.
-- Don’t worry about understanding every part of the syntax just yet. What’s important is to notice that we are using the printf function to print text in C.
-- Go ahead and try running the code to check if it compiles and executes correctly. In the upcoming sections, we’ll break down each part of the code, explain how C processes it, and walk through what happens during compilation and execution.
+-
+
+In this example, we’re introducing a basic **C program** that displays a simple welcome message on the screen.
+
+-
+
+Don’t worry about understanding every part of the syntax just yet. What’s important is to notice that we are using the `printf` function to print text in C.
+
+-
+
+Go ahead and try running the code to check if it compiles and executes correctly. In the upcoming sections, we’ll break down each part of the code, explain how C processes it, and walk through what happens during compilation and execution.
 
 ## Solution
 
-**Language:** c_cpp  
-**Runtime:** N/A  
+**Language:** C  
+**Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2026-11-04T05:20:29.032Z  
+**Submitted:** 2026-12-29T15:49:59.784Z  
 
-```c_cpp
+```c
 #include <stdio.h> // Include the standard input-output library
 
 // Main function with an explicit return type
