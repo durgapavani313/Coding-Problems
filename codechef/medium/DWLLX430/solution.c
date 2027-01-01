@@ -1,0 +1,25 @@
+#include <stdio.h>
+#include <string.h>
+
+// Function declaration
+void compareStrings(char s1[], char s2[]);
+    
+int main()
+{
+    char s1[100], s2[100];
+    scanf("%s",s1);
+    scanf("%s",s2);
+    compareStrings(s1,s2);
+}
+void compareStrings(char s1[], char s2[])
+{
+    if(strcmp(s1,s2)==0)
+    {
+        printf("Strings are equal");
+    }
+    else
+    {
+        printf("Strings are not equal");
+    }
+}
+    
